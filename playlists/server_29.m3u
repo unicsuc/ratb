@@ -93,6 +93,74 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=89500
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=895004&extension=ts
 #EXTINF:-1 group-title="UCL┃ CHAMPIONS LEAGUE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" tvg-id="895005",UCL┃ TABII SPOR 6 HD [TR]
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=895005&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_homealone.png" tvg-id="2456336",XMAS ❄┃ HOME ALONE HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456336&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456330",XMAS ❄┃ XMAS PREMIERE 1 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456330&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456331",XMAS ❄┃ XMAS PREMIERE 2 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456331&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456332",XMAS ❄┃ XMAS PREMIERE 3 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456332&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456333",XMAS ❄┃ XMAS MOVIE 1 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456333&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456334",XMAS ❄┃ XMAS MOVIE 2 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456334&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456335",XMAS ❄┃ XMAS MOVIE 3 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456335&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456337",XMAS ❄┃ XMAS SHOW HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456337&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456338",XMAS ❄┃ XMAS KIDS 1 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456338&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456339",XMAS ❄┃ XMAS KIDS 2 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456339&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456340",XMAS ❄┃ XMAS JUNIOR 1 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456340&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456341",XMAS ❄┃ XMAS JUNIOR 2 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456341&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456342",XMAS ❄┃ XMAS MUSIC 1 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456342&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456343",XMAS ❄┃ XMAS MUSIC 2 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456343&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456344",XMAS ❄┃ AMBIENT 1 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456344&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456345",XMAS ❄┃ AMBIENT 2 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456345&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456346",XMAS ❄┃ AMBIENT 3 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456346&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456347",XMAS ❄┃ AMBIENT 4 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456347&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456348",XMAS ❄┃ AMBIENT 5 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456348&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456349",XMAS ❄┃ ATMOSPHERE 1 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456349&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456350",XMAS ❄┃ ATMOSPHERE 2 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456350&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_hallmark.png" tvg-id="2456317",XMAS ❄┃ HALLMARK CHANNEL INFO
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456317&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_hallmark.png" tvg-id="2456318",XMAS ❄┃ HALLMARK CHANNEL 1 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456318&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_hallmark.png" tvg-id="2456319",XMAS ❄┃ HALLMARK CHANNEL 2 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456319&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_hallmark.png" tvg-id="2456320",XMAS ❄┃ HALLMARK CHANNEL 3 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456320&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_hallmark.png" tvg-id="2456321",XMAS ❄┃ HALLMARK CHANNEL 4 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456321&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_hallmark.png" tvg-id="2456322",XMAS ❄┃ HALLMARK CHANNEL 5 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456322&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_hallmark.png" tvg-id="2456323",XMAS ❄┃ HALLMARK CHANNEL 6 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456323&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_hallmark.png" tvg-id="2456324",XMAS ❄┃ HALLMARK CHANNEL 7 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456324&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_hallmark.png" tvg-id="2456325",XMAS ❄┃ HALLMARK CHANNEL 8 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456325&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_hallmark.png" tvg-id="2456326",XMAS ❄┃ HALLMARK CHANNEL 9 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456326&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_hallmark.png" tvg-id="2456327",XMAS ❄┃ HALLMARK CHANNEL 10 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456327&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_hallmark.png" tvg-id="2456328",XMAS ❄┃ HALLMARK CHANNEL 11 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456328&extension=ts
+#EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_hallmark.png" tvg-id="2456329",XMAS ❄┃ HALLMARK CHANNEL 12 HD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2456329&extension=ts
 #EXTINF:-1 group-title="NL┃ NEDERLAND HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_npo_050bf15fed20.png" tvg-id="1359",NL┃ NPO 1 HD
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1359&extension=ts
 #EXTINF:-1 group-title="NL┃ NEDERLAND HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_npo_c1fb02030843.png" tvg-id="1358",NL┃ NPO 2 HD
@@ -751,7 +819,7 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=53193
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=531914&extension=ts
 #EXTINF:-1 group-title="NL┃ VIAPLAY F1 REPLAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" tvg-id="575526",NL┃ VIAPLAY F1 QATAR 1STE VRIJE TRAINING HERHALINGEN
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=575526&extension=ts
-#EXTINF:-1 group-title="NL┃ VIAPLAY F1 REPLAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" tvg-id="575525",NL┃ VIAPLAY F1 LAS VEGAS 2DE VRIJE TRAINING HERHALINGEN / SPRINTRACE KWALIFICATIE HERHALINGEN
+#EXTINF:-1 group-title="NL┃ VIAPLAY F1 REPLAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" tvg-id="575525",NL┃ VIAPLAY F1 QATAR 2DE VRIJE TRAINING HERHALINGEN / SPRINTRACE KWALIFICATIE HERHALINGEN
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=575525&extension=ts
 #EXTINF:-1 group-title="NL┃ VIAPLAY F1 REPLAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" tvg-id="575524",NL┃ VIAPLAY F1 LAS VEGAS 3DE VRIJE TRAINING / SPRINTRACE HERHALINGEN
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=575524&extension=ts
@@ -855,7 +923,7 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=12242
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1224230&extension=ts
 #EXTINF:-1 group-title="NL┃ VIAPLAY VROOOOOM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8bf539b6bb689d09.png" tvg-id="1224231",NL┃ VIAPLAY VROOOOOM REPLAY 36 HD [22-11-2026]
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1224231&extension=ts
-#EXTINF:-1 group-title="NL┃ VIAPLAY VROOOOOM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8bf539b6bb689d09.png" tvg-id="1224232",NL┃ VIAPLAY VROOOOOM REPLAY 37 HD [09-11-2025]
+#EXTINF:-1 group-title="NL┃ VIAPLAY VROOOOOM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8bf539b6bb689d09.png" tvg-id="1224232",NL┃ VIAPLAY VROOOOOM REPLAY 37 HD [28-11-2026]
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1224232&extension=ts
 #EXTINF:-1 group-title="NL┃ VIAPLAY VROOOOOM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8bf539b6bb689d09.png" tvg-id="1224233",NL┃ VIAPLAY VROOOOOM REPLAY 38 HD [21-11-2025]
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1224233&extension=ts
@@ -869,12 +937,6 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=12242
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1224263&extension=ts
 #EXTINF:-1 group-title="NL┃ VIAPLAY VROOOOOM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8bf539b6bb689d09.png" tvg-id="1224287",NL┃ VIAPLAY VROOOOOM REPLAY 43 HD [07-12-2025]
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1224287&extension=ts
-#EXTINF:-1 group-title="NL┃ VIAPLAY VROOOOOM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8bf539b6bb689d09.png" tvg-id="1224288",NL┃ VIAPLAY VROOOOOM REPLAY 44 HD
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1224288&extension=ts
-#EXTINF:-1 group-title="NL┃ VIAPLAY VROOOOOM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8bf539b6bb689d09.png" tvg-id="1224289",NL┃ VIAPLAY VROOOOOM REPLAY 45 HD
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1224289&extension=ts
-#EXTINF:-1 group-title="NL┃ VIAPLAY VROOOOOM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8bf539b6bb689d09.png" tvg-id="1224290",NL┃ VIAPLAY VROOOOOM REPLAY 46 HD
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1224290&extension=ts
 #EXTINF:-1 group-title="NL┃ VIAPLAY PREMIER LEAGUE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f363bd6f42078ff5.png" tvg-id="557086",☰☰☰☰ UPDATE YOUR PLAYLIST ☰☰☰☰
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=557086&extension=ts
 #EXTINF:-1 group-title="NL┃ VIAPLAY PREMIER LEAGUE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" tvg-id="557088",NL┃ VIAPLAY SCHEMA
@@ -3505,39 +3567,39 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=24554
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2455418&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141382",☰☰☰☰ PPV LIVE EVENT┃ ☰☰☰☰
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141382&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141417",LIVE EVENT 01 - 5pm WWE Survivor Series War Games
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141417",LIVE EVENT 01 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141417&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141416",LIVE EVENT 02 - (SD) WWE Survivor Series War Games
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141416",LIVE EVENT 02 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141416&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141415",LIVE EVENT 03 - 3am Eternal MMA 113
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141415",LIVE EVENT 03 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141415&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141414",LIVE EVENT 04 - 10am Prelims Kabayel v Hysa
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141414",LIVE EVENT 04 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141414&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141413",LIVE EVENT 05 - 11am Musas Fight Night 4 Loriga v Cariaco
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141413",LIVE EVENT 05 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141413&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141412",LIVE EVENT 06 - 12pm KOK Fight Night
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141412",LIVE EVENT 06 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141412&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141411",LIVE EVENT 07 - 12pm Memphis Wrestling Thanksgiving Little Boogeyman
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141411",LIVE EVENT 07 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141411&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141410",LIVE EVENT 08 - 1pm Kabayel v Hysa
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141410",LIVE EVENT 08 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141410&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141409",LIVE EVENT 09 - 1/3:30pm Cage Warriors 215
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141409",LIVE EVENT 09 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141409&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141408",LIVE EVENT 10 - 2pm Glory Rivals 6
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141408",LIVE EVENT 10 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141408&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141407",LIVE EVENT 11 - 2pm True Grit Wrestling Test Your Mettle
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141407",LIVE EVENT 11 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141407&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141406",LIVE EVENT 12 - 7pm ACW November Reign
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141406",LIVE EVENT 12 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141406&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141405",LIVE EVENT 13 - 10pm MMA Mexico 10
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141405",LIVE EVENT 13 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141405&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141404",LIVE EVENT 14 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141404&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141403",LIVE EVENT 15 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141403&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141402",LIVE EVENT 16 - 1pm 4 Cylinder Nationals Cherokee
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141402",LIVE EVENT 16 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141402&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141401",LIVE EVENT 17 - 6:15pm USAC Turkey Night Grand Prix Ventura
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141401",LIVE EVENT 17 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141401&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141400",LIVE EVENT 18 - NO EVENT
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141400&extension=ts
@@ -3573,13 +3635,13 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=11413
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141385&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141384",LIVE EVENT 34 -
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141384&extension=ts
-#EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="181569",UFC event: 0 name: SHURIKEN FIGHT SERIES 25 start:2026-11-21 08:25:00 stop:2026-11-21 12:30:00
+#EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="181569",UFC 00 : CAGE WARRIORS 215 PRELIMS start:2026-11-28 18:55:00 stop:2026-11-28 20:30:00
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=181569&extension=ts
-#EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="181568",UFC event: 1 name: UFC FIGHT NIGHT: PROCHAZKA VS STIRLING  start:2026-11-21 18:55:00 stop:2026-11-21 22:00:00
+#EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="181568",UFC 01 : CAGE WARRIORS 215: DAVIES VS VUCENIC start:2026-11-28 21:25:00 stop:2026-11-29 02:30:00
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=181568&extension=ts
-#EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="181567",UFC event: 2 name: WOW 34 start:2026-11-21 20:55:00 stop:2026-11-22 02:00:00
+#EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="181567",UFC 02 : (ESPAÑOL) MMA MEXICO 10 start:2026-11-29 03:55:00 stop:2026-11-29 09:00:00
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=181567&extension=ts
-#EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141607",UFC event: 3 name: UFC FIGHT NIGHT: PROCHAZKA VS STIRLING PRELIMS start:2026-11-21 15:55:00 stop:2026-11-21 21:00:00
+#EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141607",UFC 03 : MMA MEXICO 10 start:2026-11-29 03:55:00 stop:2026-11-29 09:00:00
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141607&extension=ts
 #EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141606",UFC event: 4 name: UFC QATAR: POST-FIGHT PRESS CONFERENCE start:2026-11-21 22:10:00 stop:2026-11-21 23:15:00
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1141606&extension=ts
@@ -12463,7 +12525,7 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=94158
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=941581&extension=ts
 #EXTINF:-1 group-title="FR┃ DAZN LIVE PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_df4cd284935f071b.png" tvg-id="941580",FR┃ DAZEN EVENT 10 HD
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=941580&extension=ts
-#EXTINF:-1 group-title="FR┃ DISNEY+ SPORT PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" tvg-id="1987629",D+ FR 01|  Biathlon - avant course (2026-11-28 10:35:00)
+#EXTINF:-1 group-title="FR┃ DISNEY+ SPORT PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" tvg-id="1987629",D+ FR 01|  NCAA Women's Basketball - Transylvania vs. Eastern Kentucky (2026-11-29 18:50:00)
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1987629&extension=ts
 #EXTINF:-1 group-title="FR┃ DISNEY+ SPORT PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" tvg-id="1987630",D+ FR 02|  NCAA Swimming & Diving - Georgia Fall Invitational (Diving Prelims) (2026-11-21 16:20:00)
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1987630&extension=ts
@@ -21085,27 +21147,27 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=13653
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1365359&extension=ts
 #EXTINF:-1 group-title="USA┃ NBA LEAGUE PASS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1365360",USA┃ NBA LEAGUE PASS 15
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1365360&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118739",New York Knicks vs Miami Heat @ Nov 27 7:00 PM :NBA  01
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118739",Washington Wizards vs Orlando Magic @ Nov 28 5:00 PM :NBA  01
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1118739&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118740",Detroit Pistons vs Milwaukee Bucks @ Nov 27 7:30 PM :NBA  02
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118740",Charlotte Hornets vs Brooklyn Nets @ Nov 28 6:00 PM :NBA  02
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1118740&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118741",Indiana Pacers vs Philadelphia 76ers @ Nov 27 7:30 PM :NBA  03
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118741",Chicago Bulls vs Indiana Pacers @ Nov 28 8:00 PM :NBA  03
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1118741&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118742",Toronto Raptors vs Brooklyn Nets (Raptors) @ Nov 27 7:30 PM :NBA  04
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118742",Milwaukee Bucks vs Oklahoma City Thunder @ Nov 28 8:00 PM :NBA  04
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1118742&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118743",Boston Celtics vs Atlanta Hawks @ Nov 27 8:00 PM :NBA  05
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118743",Houston Rockets vs Philadelphia 76ers @ Nov 28 8:30 PM :NBA  05
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1118743&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118744",Minnesota Timberwolves vs Memphis Grizzlies @ Nov 27 8:30 PM :NBA  06
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118744",:NBA  06
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1118744&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118745",Phoenix Suns vs Dallas Mavericks @ Nov 27 9:00 PM :NBA  07
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118745",:NBA  07
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1118745&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118746",San Antonio Spurs vs Los Angeles Lakers @ Nov 27 9:30 PM :NBA  08
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118746",:NBA  08
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1118746&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118747",Utah Jazz vs Denver Nuggets @ Nov 27 9:30 PM :NBA  09
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118747",:NBA  09
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1118747&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118748",LA Clippers vs New Orleans Pelicans @ Nov 27 9:30 PM :NBA  10
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118748",:NBA  10
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1118748&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118749",Portland Trail Blazers vs Golden State Warriors @ Nov 27 9:30 PM :NBA  11
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118749",:NBA  11
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1118749&extension=ts
 #EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118750",:NBA  12
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1118750&extension=ts
@@ -21213,31 +21275,31 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=56923
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=569229&extension=ts
 #EXTINF:-1 group-title="USA┃ NBA REPLAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e66fd85bbe4e930b.png" tvg-id="569228",US┃ NBA REPLAY 17 HD
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=569228&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120139",NHL | 01 - 4pm Canadiens @ Golden Knights
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120139",NHL | 01 - 2pm Wild @ Blackhawks
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1120139&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120140",NHL | 02 - 6pm Lightning @ Panthers
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120140",NHL | 02 - 5pm Canucks @ Bruins
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1120140&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120141",NHL | 03 - 7pm Predators @ Red Wings
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120141",NHL | 03 -
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1120141&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120142",NHL | 04 - 7pm Jets @ Devils
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120142",NHL | 04 -
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1120142&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120143",NHL | 05 - 7pm Flames @ Rangers
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120143",NHL | 05 -
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1120143&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120144",NHL | 06 - 7pm Maple Leafs @ Penguins
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120144",NHL | 06 -
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1120144&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120145",NHL | 07 - 7pm Senators @ Hurricanes
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120145",NHL | 07 -
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1120145&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120146",NHL | 08 - 7pm Capitals @ Blues
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120146",NHL | 08 -
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1120146&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120147",NHL | 09 - 7:30pm Islanders @ Flyers
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120147",NHL | 09 -
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1120147&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120148",NHL | 10 - 8pm Mammoth @ Stars
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120148",NHL | 10 -
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1120148&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120149",NHL | 11 - 9pm Sharks @ Avalanche
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120149",NHL | 11 -
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1120149&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120150",NHL | 12 - 9pm Ducks @ Kings
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120150",NHL | 12 -
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1120150&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120151",NHL | 13 - 10pm Oilers @ Kraken
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120151",NHL | 13 -
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1120151&extension=ts
 #EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120152",NHL | 14 -
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1120152&extension=ts
@@ -21687,23 +21749,23 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=13667
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1366776&extension=ts
 #EXTINF:-1 group-title="USA┃ MILB" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2ffa91b1400744f1.png" tvg-id="1366775",:Milb  100
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=1366775&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861596",The Kid From Philly @ :MLS  01
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861596",MLS Cup On Film @ :MLS  01
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=861596&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861597",MLS Young Player of the Year @ :MLS  02
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861597",The Kid From Philly @ :MLS  02
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=861597&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861598",MLS Cup On Film @ :MLS  03
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861598",MLS Young Player of the Year @ :MLS  03
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=861598&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861599",MLS Countdown @ Nov 27 7:15 PM :MLS  04
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861599",Charlotte FC vs Chicago Fire FC @ Nov 28 12:30 PM :MLS  04
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=861599&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861600",Columbus Crew vs Inter Miami CF @ Nov 27 8:00 PM :MLS  05
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861600",Houston Dynamo FC vs San Jose Earthquakes @ Nov 28 2:00 PM :MLS  05
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=861600&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861601",Real Salt Lake vs Vancouver Whitecaps FC @ Nov 27 9:45 PM :MLS  06
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861601",Philadelphia Union vs New England Revolution @ Nov 28 4:00 PM :MLS  06
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=861601&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861602",MLS Wrap Up⁩ @ Nov 28 12:45 AM :MLS  07
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861602",FC Cincinnati vs Nashville SC @ Nov 28 6:00 PM :MLS  07
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=861602&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861603",:MLS  08
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861603",Los Angeles Football Club vs St Louis CITY SC @ Nov 28 8:00 PM :MLS  08
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=861603&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861604",:MLS  09
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861604",Portland Timbers vs FC Dallas @ Nov 28 10:15 PM :MLS  09
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=861604&extension=ts
 #EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861605",:MLS  10
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=861605&extension=ts
@@ -52011,6 +52073,32 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=80940
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=809411&extension=ts
 #EXTINF:-1 group-title="WORLD CRICKET" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" tvg-id="809410",WC┃ CRICKET GOLD HD
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=809410&extension=ts
+#EXTINF:-1 group-title="RELAX TV CHRISTMAS" tvg-logo="https://png.pngtree.com/png-clipart/20241108/original/pngtree-professional-3d-christmas-logo-with-santa-claus-and-holiday-ornaments-for-png-image_16744462.png" tvg-id="2455817",RX┃ CHRISTMAS VILLAGE COZY - FHD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2455817&extension=ts
+#EXTINF:-1 group-title="RELAX TV CHRISTMAS" tvg-logo="https://png.pngtree.com/png-clipart/20241108/original/pngtree-professional-3d-christmas-logo-with-santa-claus-and-holiday-ornaments-for-png-image_16744462.png" tvg-id="2455816",RX┃ CHRISTMAS FIREPLACE HOLIDAY - 4K
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2455816&extension=ts
+#EXTINF:-1 group-title="RELAX TV CHRISTMAS" tvg-logo="https://png.pngtree.com/png-clipart/20241108/original/pngtree-professional-3d-christmas-logo-with-santa-claus-and-holiday-ornaments-for-png-image_16744462.png" tvg-id="2455815",RX┃ CHRISTMAS SLEEP - FHD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2455815&extension=ts
+#EXTINF:-1 group-title="RELAX TV CHRISTMAS" tvg-logo="https://png.pngtree.com/png-clipart/20241108/original/pngtree-professional-3d-christmas-logo-with-santa-claus-and-holiday-ornaments-for-png-image_16744462.png" tvg-id="2455814",RX┃ CHRISTMAS CALM - FHD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2455814&extension=ts
+#EXTINF:-1 group-title="RELAX TV CHRISTMAS" tvg-logo="https://png.pngtree.com/png-clipart/20241108/original/pngtree-professional-3d-christmas-logo-with-santa-claus-and-holiday-ornaments-for-png-image_16744462.png" tvg-id="2455813",RX┃ CHRISTMAS CAROL - FHD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2455813&extension=ts
+#EXTINF:-1 group-title="RELAX TV CHRISTMAS" tvg-logo="https://png.pngtree.com/png-clipart/20241108/original/pngtree-professional-3d-christmas-logo-with-santa-claus-and-holiday-ornaments-for-png-image_16744462.png" tvg-id="2455812",RX┃ CHRISTMAS SOFT PIANO - FHD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2455812&extension=ts
+#EXTINF:-1 group-title="RELAX TV CHRISTMAS" tvg-logo="https://png.pngtree.com/png-clipart/20241108/original/pngtree-professional-3d-christmas-logo-with-santa-claus-and-holiday-ornaments-for-png-image_16744462.png" tvg-id="2455811",RX┃ CHRISTMAS AMBIENCE - 4K
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2455811&extension=ts
+#EXTINF:-1 group-title="RELAX TV CHRISTMAS" tvg-logo="https://png.pngtree.com/png-clipart/20241108/original/pngtree-professional-3d-christmas-logo-with-santa-claus-and-holiday-ornaments-for-png-image_16744462.png" tvg-id="2455810",RX┃ PEACEFUL CHRISTMAS EVE - 4K
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2455810&extension=ts
+#EXTINF:-1 group-title="RELAX TV CHRISTMAS" tvg-logo="https://png.pngtree.com/png-clipart/20241108/original/pngtree-professional-3d-christmas-logo-with-santa-claus-and-holiday-ornaments-for-png-image_16744462.png" tvg-id="2455809",RX┃ PEACEFUL CHRISTMAS - FHD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2455809&extension=ts
+#EXTINF:-1 group-title="RELAX TV CHRISTMAS" tvg-logo="https://png.pngtree.com/png-clipart/20241108/original/pngtree-professional-3d-christmas-logo-with-santa-claus-and-holiday-ornaments-for-png-image_16744462.png" tvg-id="2455808",RX┃ MAGICAL CHRISTMAS WINTER - 4K
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2455808&extension=ts
+#EXTINF:-1 group-title="RELAX TV CHRISTMAS" tvg-logo="https://png.pngtree.com/png-clipart/20241108/original/pngtree-professional-3d-christmas-logo-with-santa-claus-and-holiday-ornaments-for-png-image_16744462.png" tvg-id="2455807",RX┃ CHRISTMAS FIREPLACE RELAX - 4K
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2455807&extension=ts
+#EXTINF:-1 group-title="RELAX TV CHRISTMAS" tvg-logo="https://png.pngtree.com/png-clipart/20241108/original/pngtree-professional-3d-christmas-logo-with-santa-claus-and-holiday-ornaments-for-png-image_16744462.png" tvg-id="2455806",RX┃ CHRISTMAS JAZZ FIREPLACE - FHD
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2455806&extension=ts
+#EXTINF:-1 group-title="RELAX TV CHRISTMAS" tvg-logo="https://png.pngtree.com/png-clipart/20241108/original/pngtree-professional-3d-christmas-logo-with-santa-claus-and-holiday-ornaments-for-png-image_16744462.png" tvg-id="2455805",RX┃ COZY CHRISTMAS NIGHT - 4K
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2455805&extension=ts
 #EXTINF:-1 group-title="RELAX TV 4K" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_de1f7a0f5b737915.png" tvg-id="2282816",RX┃ RELAX THE NETHERLANDS 4K
 http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:BB:F6:57&stream=2282816&extension=ts
 #EXTINF:-1 group-title="RELAX TV 4K" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_de1f7a0f5b737915.png" tvg-id="2282817",RX┃ RELAX GERMANY 4K
