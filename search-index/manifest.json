@@ -1,13 +1,13 @@
 {
   "schema_version": "3-catalog-sqlite",
-  "repo_commit": "e4290605a82f8ea4849e7a9eff8b5ecaba589268",
-  "generated_at": "2026-11-30T08:55:40.501823+00:00",
+  "repo_commit": "ccb1f03ca433dd6e25eaf182d1716dd254083302",
+  "generated_at": "2026-12-01T17:30:27.823131+00:00",
   "playlist_count": 80,
-  "channel_count": 1941386,
-  "category_count": 31542,
-  "skipped_without_stream_id": 419,
+  "channel_count": 1948932,
+  "category_count": 32238,
+  "skipped_without_stream_id": 418,
   "archive": "playlist_search.db.zip",
   "archive_url": "https://raw.githubusercontent.com/unicsuc/ratb/main/search-index/playlist_search.db.zip",
-  "archive_size": 91886893,
-  "archive_sha256": "8de793cfb462165662357d5a08f1f37d611d4cd6f654b33ccfb32a09c897217c"
+  "archive_size": 92100044,
+  "archive_sha256": "41e2728a09b3a3a4e231640145e23d8ba28efe46df75efbaacb0cb0368f8142a"
 }
