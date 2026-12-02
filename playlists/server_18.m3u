@@ -887,20 +887,6 @@ http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=836425&extensio
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=836424&extension=ts
 #EXTINF:-1 group-title="TR ✨  MUZIK" tvg-logo="https://www.logolarimiz.com/logo/Turkiye/yildiz-en.png" tvg-id="836423",YILDIZ EN TV
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=836423&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796983",İBRAHİM ERKAL
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796983&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796982",CANDAN ERCETİN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796982&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796981",YİLDİZ TİLBE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796981&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796980",EBRU GUNDES
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796980&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796979",EMRAH İPEK
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796979&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796978",SİBEL CAN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796978&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796977",EMRE FEL
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796977&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="578572",BARİS MANCO
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=578572&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="578571",TARKAN
@@ -915,52 +901,6 @@ http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=578568&extensio
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=578567&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="578566",FERDİ TAYFUR
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=578566&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796976",ARABESKİN KRALLARİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796976&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796971",NOSTALJİ FİLM MUZİKLERİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796971&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796970",NOSTALJİ POP
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796970&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796969",N0STALJİ 70 80 LER
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796969&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796968",TÜRK SANAT MÜZİĞİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796968&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796967",ZEROONE TÜRKÜ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796967&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796966",TÜRKCE POP MİX
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796966&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796965",2000 LER POP .
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796965&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796964",2000 LER SLOW.
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796964&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796963",90 LAR SLOW
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796963&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796962",TURK SLOW
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796962&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796961",MEZDEKE 2
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796961&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796960",MEZDEKE 1
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796960&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796959",SLOW KARADENİZ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796959&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796958",HALAY OYUNLARİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796958&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796957",HAREKETLİ KARADENİZ TÜRKÜLERİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796957&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796956",KEMENCE OYUN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796956&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796955",ROMAN HAVASİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796955&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796954",ANKARA MİX OYUNHAVASİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796954&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796953",OYUN HAVALARİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796953&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796952",BEST OF 80/90
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796952&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796951",ROMANTİC
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796951&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796950",DİSKO 90 LAR
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796950&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796949",DİSKO 80 LER
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796949&extension=ts
 #EXTINF:-1 group-title="TR ✨  MUZIK" tvg-logo="https://i.ibb.co/7NrPpjh/logo.png" tvg-id="554047",MUZIK  7/24 | TURKCE POP 1
@@ -1197,14 +1137,6 @@ http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=739687&extensio
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=739688&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="739689",ZERO TR MUSİC 20 FHD
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=739689&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796972",DJ STUDİO MİX 1
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796972&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796975",DJ STUDİO MİX 4
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796975&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796973",DJ STUDİO MİX 2
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796973&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="796974",DJ STUDİO MİX 3
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796974&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="768436",EU: MUSİC POP 1 FHD
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=768436&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 MUZIK" tvg-logo="https://i.ibb.co/Jjk2cQJ3/zeroone-muzik.png" tvg-id="768435",EU: MUSİC POP 2 FHD
@@ -1365,6 +1297,14 @@ http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=530&extension=t
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=531&extension=ts
 #EXTINF:-1 group-title="TR ✨ YEREL" tvg-logo="https://r.resimlink.com/2B4Vb.png" tvg-id="532",ZONGULDAK KANAL Z
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=532&extension=ts
+#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6CVXeusEugERaytHpoV2ffgcnHO.jpg" tvg-id="938441",Susuz Yaz (2026) ⚜️ SON BOLUM
+http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=938441&extension=ts
+#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kSTdVwURCDjqIQmYrVeTZIFXxzE.jpg" tvg-id="933435",Anne Yarısı (2026)  ⚜️ SON BOLUM
+http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=933435&extension=ts
+#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iXgalcTI4nBc4Dw0Ef4LevCz1Qp.jpg" tvg-id="931518",Tuzlu Kahve ⚜️ SON BOLUM
+http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=931518&extension=ts
+#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gLGXHS3o0BuJhd3wDTTYddrRsxZ.jpg" tvg-id="643890",MEHMED FETIHLER SULTANI ⚜️ SON BOLUM
+http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=643890&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/E8tR39iX2XNZdqeDA5REFDquU6.jpg" tvg-id="786549",UZAK SEHIR ⚜️ SON BOLUM
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=786549&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qnImGr6hA1GJb0IBxulxoOswF6D.jpg" tvg-id="932064",Altı Üstü İstanbul ⚜️ SON BOLUM
@@ -1401,14 +1341,8 @@ http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=875813&extensio
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=932308&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bu8ks983hBPEzyAH8gSATW5aPJ7.jpg" tvg-id="873456",YERALTI  ⚜️ SON BOLUM
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=873456&extension=ts
-#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kSTdVwURCDjqIQmYrVeTZIFXxzE.jpg" tvg-id="933435",Anne Yarısı (2026)  ⚜️ SON BOLUM
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=933435&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1N3EctW7cweMUbq3aQZyV0GEEZH.jpg" tvg-id="932281",Haysiyet (2026)  ⚜️ SON BOLUM
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=932281&extension=ts
-#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iXgalcTI4nBc4Dw0Ef4LevCz1Qp.jpg" tvg-id="931518",Tuzlu Kahve ⚜️ SON BOLUM
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=931518&extension=ts
-#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gLGXHS3o0BuJhd3wDTTYddrRsxZ.jpg" tvg-id="643890",MEHMED FETIHLER SULTANI ⚜️ SON BOLUM
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=643890&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sQTx2hiwi9CmRYyt6CAV5sf8C1T.jpg" tvg-id="853620",Halef: Köklerin Çağrısı  ⚜️ SON BOLUM
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=853620&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zOqcJuBcEgzwKax9jHQM4MGAy0y.jpg" tvg-id="935067",Sevdam Karadeniz (2026) ⚜️ SON BOLUM
@@ -1539,172 +1473,6 @@ http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=633220&extensio
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=640328&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/igRJyt842ceKg1pM0J7C9XiDDNb.jpg" tvg-id="640329",GUZEL ASKLAR DIYARI ⚜️ SON BOLUM
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=640329&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664263",SYLVESTER STALLONE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664263&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664262",ARNOLD SCHWARZENEGGER
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664262&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664261",JASON STATHAM
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664261&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664260",LEONARDO DİCAPRİO
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664260&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664259",BRUCE WİLLİS
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664259&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664258",KEANU REEVES
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664258&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664255",DWAYNE JOHNSON
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664255&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664254",NİCOLAS CAGE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664254&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664253",JOHNNY DEPP
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664253&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664251",SCOTT ADKİNS
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664251&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664257",JIM CARREY
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664257&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664313",JAMES BOND
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664313&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664299",RAMBO
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664299&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664295",BRAD PİTT
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664295&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664294",JET LI
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664294&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664305",BRUCE LEE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664305&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664302",IP-MAN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664302&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664293",VAN DAMME
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664293&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664292",Jackie Chan
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664292&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664252",CHRİS HEMSWORTH
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664252&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664291",ALIEN VE PREDATOR
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664291&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664290",JOHN WİCK
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664290&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664303",4K SİNEMA
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664303&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664250",ZEROONE ACTİON
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664250&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664249",ZEROONE ACTİON 2
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664249&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664248",ZEROONE ACTİON 3
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664248&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664242",ZEROONE FANTASTİC 1
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664242&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664241",ZEROONE FANTASTİC 2
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664241&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664240",ZEROONE BILIMKURGU 1
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664240&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664239",ZEROONE BİLİMKURGU 2
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664239&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664238",ZEROONE UZAKDOGU
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664238&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664237",ZEROONE DÖVÜŞ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664237&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664236",ZEROONE ROMANTİC
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664236&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664235",ZEROONE BOLLYWOOD
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664235&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664234",ZEROONE ANİMASYON
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664234&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664233",ZEROONE SAVAS
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664233&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664232",ZEROONE DRAMA
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664232&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664231",ZEROONE WESTERN 1
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664231&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664230",ZEROONE KORKU  18
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664230&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 FILM YERLI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664247",YERLİ KOMEDİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664247&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 FILM YERLI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664246",YERLİ KOMEDİ 2
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664246&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 FILM YERLI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664245",YERLİ KOMEDİ 3
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664245&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 FILM YERLI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664244",YERLİ SİNEMA
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664244&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664243",ZEROONE AİLE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664243&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664311",TERMİNATOR
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664311&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664289",ZOR ÖLÜM
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664289&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664288",CEHENNEM SİLAHİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664288&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664285",GOREVİMİZ TEHLİKE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664285&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664284",KENKİN NİSANCİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664284&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664287",SON DURAK
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664287&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664298",SAW - TESTERE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664298&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664315",MATRİX
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664315&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664310",BATMAN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664310&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664309",SUPERMAN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664309&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664321",MUMYA
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664321&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664308",POLİS AKEDEMİSİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664308&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664320",KARAYİP KORSANLARI
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664320&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664306",ÖLÜMCÜL DENEY
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664306&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664319",GELECEGE DÖNÜS
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664319&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664317",TRANSFORMENS
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664317&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664314",ALACAKARANLIK
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664314&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664318",YUZUKLERİN EFENDİSİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664318&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664316",HARRY PORTER
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664316&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664312",HOBBİT
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664312&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664301",JURASSİC PARK
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664301&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664300",KARANLİKLAR ULKESİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664300&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664297",STAR TREK
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664297&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664296",13. CUMA
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664296&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664304",MARVEL 4K
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664304&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664307",SPİDERMAN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664307&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664286",X-MEN HD
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664286&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664283",KORKUNC BİR FİLM
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664283&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664282",YERALTİ CANAVARİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664282&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664281",MAYMUNLAR CEHENNEMİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664281&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664280",YENİLMEZ HD
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664280&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664279",SİYAH GİYEN ADAMLAR
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664279&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664278",ROBOCOP
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664278&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664277",MAD MAX
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664277&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664276",HİZLİ VE ÖFKELİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664276&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664275",THOR
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664275&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664274",XXX YENİ NESİL AJAN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664274&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664273",GODZİLLA & KONG
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664273&extension=ts
-#EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664272",KAPTAN AMERİKA
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664272&extension=ts
 #EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="797808",TR: ZERO NETFLİX 1 FHD 7/24
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=797808&extension=ts
 #EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="797807",TR: ZERO NETFLİX 2 FHD 7/24
@@ -1785,28 +1553,6 @@ http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=768469&extensio
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=768468&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 FILM YERLI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="768467",TR: YERLİ FİLM 30 FHD 7/24
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=768467&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 FILM YERLI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664331",RECEP İVEDİK
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664331&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="664330",KEMAL SUNAL
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664330&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="664329",ZEKİ VE METİN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664329&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="664328",KEMAL SUNAL 2
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664328&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="664327",KEMAL SUNAL 3
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664327&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="664326",KEMAL SUNAL 4
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664326&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="664325",YESİLCAM 4K
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664325&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="664324",KADİR İNANİR
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664324&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 FILM YERLI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664323",MASKELİ BEŞLER
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664323&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 FILM YERLI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664322",SAFAK SEZER
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664322&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 FILM YERLI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="664256",CEM YİLMAZ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664256&extension=ts
 #EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="768517",TR: DUBLAJ FİLM  1 FHD 7/24
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=768517&extension=ts
 #EXTINF:-1 group-title="TR ✨  Z1 FILM YABANCI" tvg-logo="https://i.ibb.co/jkBQd5yX/6895f6d58c6b79125801fa16.png" tvg-id="768516",TR: DUBLAJ FİLM  2 FHD 7/24
@@ -3245,80 +2991,16 @@ http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=552862&extensio
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=552861&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 DIZI YERLI" tvg-logo="https://i.ibb.co/60RchYSk/6895fbcc8c6b79125801fa40.png" tvg-id="552860",DIZI 24/7 KURTLAR VADISI 151-300 BÖLÜM
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=552860&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796948",4K KEMAL SUNAL 1
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796948&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796947",4K KEMAL SUNAL 2
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796947&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796946",4K YESİLCAM 1
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796946&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796945",4K YESİLCAM 2
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796945&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796923",YESİLCAM TV
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796923&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796925",SİYAH BEYAZ YESİLCAM 1
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796925&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796924",SİYAH BEYAZ YESİLCAM 2
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796924&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796944",CUNEYİT ARKİN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796944&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796943",KADİR İNANİR HD
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796943&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796942",TARİK AKAN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796942&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796941",ŞENER ŞEN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796941&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796940",SADRİ ALİSİK
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796940&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796939",KARTAL TİPET
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796939&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796938",EDİZ HUN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796938&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796937",TURKAN SORAY
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796937&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796936",FATMA GİRİK
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796936&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796935",FİLİZ AKİN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796935&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796934",HULYA KOCYİGİT
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796934&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796933",GÜLŞEN BİBİKOGLU
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796933&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796932",PERİHAN SAVAS
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796932&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796931",HABABAM SİNİFİ
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796931&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796930",İBRAHİM TATLİSES
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796930&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796929",YILMAZ GUNEY
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796929&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796928",FERDİ TAYFUR.
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796928&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796927",ORHAN GENCEBAY.
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796927&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="796926",MÜSLÜM GÜRSES.
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796926&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 DIZI YERLI" tvg-logo="https://i.ibb.co/60RchYSk/6895fbcc8c6b79125801fa40.png" tvg-id="439816",KURTLAR VADISI
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=439816&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 DIZI YERLI" tvg-logo="https://i.ibb.co/60RchYSk/6895fbcc8c6b79125801fa40.png" tvg-id="664269",EZEL
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664269&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 DIZI YERLI" tvg-logo="https://i.ibb.co/60RchYSk/6895fbcc8c6b79125801fa40.png" tvg-id="440193",ÇUKUR
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=440193&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 DIZI YERLI" tvg-logo="https://i.ibb.co/60RchYSk/6895fbcc8c6b79125801fa40.png" tvg-id="439812",RAMO
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=439812&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 DIZI YERLI" tvg-logo="https://i.ibb.co/60RchYSk/6895fbcc8c6b79125801fa40.png" tvg-id="578558",KARA PARA AŞK
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=578558&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 DIZI YERLI" tvg-logo="https://i.ibb.co/60RchYSk/6895fbcc8c6b79125801fa40.png" tvg-id="664264",ERKENCİ KUS
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664264&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 DIZI YERLI" tvg-logo="https://i.ibb.co/60RchYSk/6895fbcc8c6b79125801fa40.png" tvg-id="664267",GADDAR
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664267&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 DIZI YERLI" tvg-logo="https://i.ibb.co/60RchYSk/6895fbcc8c6b79125801fa40.png" tvg-id="664265",MEDCEZİR
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664265&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 DIZI YERLI" tvg-logo="https://i.ibb.co/60RchYSk/6895fbcc8c6b79125801fa40.png" tvg-id="664271",DİRİLİS ERTUGRUL
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664271&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 DIZI YERLI" tvg-logo="https://i.ibb.co/60RchYSk/6895fbcc8c6b79125801fa40.png" tvg-id="664268",KARA DAYI
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664268&extension=ts
-#EXTINF:-1 group-title="TR ✨ Z1 DIZI YERLI" tvg-logo="https://i.ibb.co/60RchYSk/6895fbcc8c6b79125801fa40.png" tvg-id="664266",MUHTESEM YÜZYİL
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=664266&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="553830",FILIM 24/7 KEMAL SUNAL 1
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=553830&extension=ts
 #EXTINF:-1 group-title="TR ✨ Z1 YESILCAM" tvg-logo="https://i.ibb.co/PsCn2zC2/6895f80c8315be2b8a01fe15.png" tvg-id="553829",FILIM 24/7 KEMAL SUNAL 2
@@ -6725,202 +6407,6 @@ http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=925958&extensio
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=925957&extension=ts
 #EXTINF:-1 group-title="DE ✨ TOP SERIEN 24/7" tvg-logo="https://r.resimlink.com/3qkpC.png" tvg-id="925956",WESTWORLD | PRIME BOX
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=925956&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823788",DENZEL WASHİNGTON
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823788&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823794",   TOM CRUISE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823794&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823798",JOHN WİCK
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823798&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823787",   ANGELİNA JOLİE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823787&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823786",BRAD PİTT
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823786&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823777",   KEANU REEVES
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823777&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823775",   WİLL SMİTH
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823775&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823774",LEONARDO DİCAPRİO
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823774&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823773",ARNOLD SCHWARZENEGGER
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823773&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823771",SYLVESTER STALLONE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823771&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823770",JASON STATHAM
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823770&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823796",   OMAR SY
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823796&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823795",   NİCOLAS CAGE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823795&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823793",   DAVE BAUTİSTA
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823793&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823792",   DANİEL CRAİG
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823792&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823791",   CHRİSTİAN BALE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823791&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823790",   AL PACİNO
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823790&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823789",   CLİNT EASTWOOD
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823789&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823782",   SCOTT ADKİNS
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823782&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823785",   STEVEN SEAGAL
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823785&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823768",JACKIE CHAN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823768&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823797",   JACKİE CHAN 2
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823797&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823776",   BRUCE WILLIS
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823776&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823772",JET LEE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823772&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823784",   DOLPH LUNDGREN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823784&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823783",   MARK WAHLBERG
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823783&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823781",   CHRİS HEMSWORTH
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823781&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823780",   TONY JAA
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823780&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823779",   JOHNNY DEPP
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823779&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823778",    DWAYNE JOHNSON
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823778&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823769",JİM CARREY
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823769&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823767",VAN DAMME
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823767&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823766",BRUCE LEE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823766&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823841",   CREED
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823841&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823828",   KARATE KİD
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823828&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823827",   İP MAN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823827&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823822",   ROCKY BALBOA
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823822&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823821",   RAMBO
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823821&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823863",   OCEANS
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823863&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823862",   PARANORMAL ACTİVİTY
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823862&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823861",   THE MARİNE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823861&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823860",   ROBOCOP
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823860&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823859",   OSTWİND
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823859&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823858",   DİE WİLDEN KERLE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823858&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823857",   BARBERSHOP
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823857&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823856",   WRONG TURN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823856&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823855",   PREDATOR
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823855&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823854",ALİEN VS PREDATOR
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823854&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823853",ALİEN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823853&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823852",   İCE AGE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823852&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823851",   RESİDENT EVİL
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823851&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823850",   JURASSİC PARK WORLD
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823850&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823849",   İRON MAN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823849&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823848",   CHUCKY
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823848&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823847",   SCREAM
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823847&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823846",   SCARY MOVİE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823846&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823845",   STİRB LANGSAM
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823845&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823844",   NİNJA TURTLES
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823844&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823843",   HARRY POTTER
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823843&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823842",   CAPTAİN AMERİCA
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823842&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823840",   SAW
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823840&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823839",   PLANET DER AFFEN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823839&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823838",   GUARDİNANS OF THE GALAXY
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823838&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823837",   DİE TRİBUTE VON PANEM
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823837&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823836",   ANT-MAN and WASP
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823836&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823835",   VENOM
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823835&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823834",   KİLL BİLL
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823834&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823833",   TWİLİGHT
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823833&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823832",   POLİCE STORY
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823832&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823831",   SPİDER MAN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823831&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823830",   MAZE RUNNER
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823830&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823829",   DOCTOR SRANGE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823829&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823826",   DEADPOOL
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823826&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823825",   HOBBİT
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823825&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823824",   HELLBOY
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823824&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823823",   BLADE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823823&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823820",   GODZİLLA AND KONG
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823820&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823819",   X-MEN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823819&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823818",   SUPERMAN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823818&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823817",   BATMAN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823817&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823808",   007 JAMES BOND
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823808&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823816",   UNDERWORLD
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823816&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823815",   DİE MUMİE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823815&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823814",   TRANSPORTER
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823814&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823813",   TRANSFORMERS
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823813&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823812",   HANGOVER
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823812&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823811",   MİSSİON İMPOSSİBLE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823811&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823810",DER HERR DER RİNGE
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823810&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823809",   TOMB RAİDER
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823809&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823807",THE EQUALIZER
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823807&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823806",   UNDİSPUTED
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823806&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823805",   THE THOR
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823805&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823804",   THE AVENGERS
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823804&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823803",   PİRATES OF THE CARİBBEAN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823803&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823802",   POLİCE ACADEMY
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823802&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823801",   FAST AND FURİOUS
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823801&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823800",   THE MATRİX
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823800&extension=ts
-#EXTINF:-1 group-title="DE ✨ Z1 24/7 ACTOR" tvg-logo="https://www.logolarimiz.com/logo/zero1/7-24_movies.png" tvg-id="823799",   THE EXPENDABLES
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=823799&extension=ts
 #EXTINF:-1 group-title="DE ✨ 24/7 ACTOR" tvg-logo="https://excpicon.cfd/parsx/de/blackbox.png" tvg-id="442170",BLACKBOX WILL SMITH
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=442170&extension=ts
 #EXTINF:-1 group-title="DE ✨ 24/7 ACTOR" tvg-logo="https://excpicon.cfd/parsx/de/blackbox.png" tvg-id="442169",BLACKBOX BRUCE WILLIS
@@ -8779,44 +8265,6 @@ http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=809949&extensio
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=809948&extension=ts
 #EXTINF:-1 group-title="VIP ✨ SPORTS EX-YU" tvg-logo="https://www.logolarimiz.com/logo/Sirbistan/ArenaSport_6.png" tvg-id="809947",BH⚜️ ARENA SPORT 6
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=809947&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796922",4K RELAX
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796922&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796921",4K RELAX 2
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796921&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796920",4K RELAX 3
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796920&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796919",4K RELAX 4
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796919&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796918",4K RELAX 5
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796918&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796917",4K RELAX 6
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796917&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796916",4K RELAX 7
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796916&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796915",4K RELAX 9 HDR
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796915&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796914",4K RELAX 10 HDR
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796914&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796913",RELAX SCREANSAVER 1
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796913&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796912",RELAX SCREANSAVER 2
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796912&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796911",RELAX SCREANSAVER 3
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796911&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796910",RELAX SCREANSAVER 4
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796910&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796909",RELAX SCREANSAVER 5
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796909&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796908",RELAX SCREANSAVER 6
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796908&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796907",RELAX SCREANSAVER 7
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796907&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796906",RELAX SCREANSAVER 8
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796906&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796905",RELAX SCREANSAVER 9
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796905&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://www.logolarimiz.com/logo/zero1/z1logov2.png" tvg-id="796904",RELAX SCREANSAVER 10
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=796904&extension=ts
 #EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://r.resimlink.com/dJUBfrZFD.png" tvg-id="440417",SCREEN THE DRIVE
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=440417&extension=ts
 #EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://r.resimlink.com/dJUBfrZFD.png" tvg-id="440418",SCREEN OCEAN
@@ -8867,8 +8315,6 @@ http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=553569&extensio
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=553568&extension=ts
 #EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://i.ibb.co/wQsdRNB/Special-Box-Relax.png" tvg-id="553567",SCREEN CAMPFIRE
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=553567&extension=ts
-#EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://i.ibb.co/wQsdRNB/Special-Box-Relax.png" tvg-id="553566",SCREEN CHICKEN
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=553566&extension=ts
 #EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://i.ibb.co/wQsdRNB/Special-Box-Relax.png" tvg-id="553565",SCREEN WINTER WONDERLAND
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:07:C1:00&stream=553565&extension=ts
 #EXTINF:-1 group-title="VIP ✨ SCREENSAVER" tvg-logo="https://i.ibb.co/wQsdRNB/Special-Box-Relax.png" tvg-id="553564",SCREEN WINTER
