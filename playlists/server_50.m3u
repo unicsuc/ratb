@@ -821,9 +821,9 @@ http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=531914&extens
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=575526&extension=ts
 #EXTINF:-1 group-title="NL┃ VIAPLAY F1 REPLAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" tvg-id="575525",NL┃ VIAPLAY F1 ABU DHABI 2DE VRIJE TRAINING HERHALINGEN / SPRINTRACE KWALIFICATIE HERHALINGEN
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=575525&extension=ts
-#EXTINF:-1 group-title="NL┃ VIAPLAY F1 REPLAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" tvg-id="575524",NL┃ VIAPLAY F1 QATAR 3DE VRIJE TRAINING / SPRINTRACE HERHALINGEN
+#EXTINF:-1 group-title="NL┃ VIAPLAY F1 REPLAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" tvg-id="575524",NL┃ VIAPLAY F1 ABU DHABI 3DE VRIJE TRAINING / SPRINTRACE HERHALINGEN
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=575524&extension=ts
-#EXTINF:-1 group-title="NL┃ VIAPLAY F1 REPLAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" tvg-id="575523",NL┃ VIAPLAY F1 QATAR KWALIFICATIE / HERHALINGEN
+#EXTINF:-1 group-title="NL┃ VIAPLAY F1 REPLAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" tvg-id="575523",NL┃ VIAPLAY F1 ABU DHABI KWALIFICATIE / HERHALINGEN
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=575523&extension=ts
 #EXTINF:-1 group-title="NL┃ VIAPLAY F1 REPLAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" tvg-id="575522",NL┃ VIAPLAY F1 QATAR RACE / HERHALINGEN
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=575522&extension=ts
@@ -927,7 +927,7 @@ http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1224231&exten
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1224232&extension=ts
 #EXTINF:-1 group-title="NL┃ VIAPLAY VROOOOOM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8bf539b6bb689d09.png" tvg-id="1224233",NL┃ VIAPLAY VROOOOOM REPLAY 38 HD [29-11-2026]
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1224233&extension=ts
-#EXTINF:-1 group-title="NL┃ VIAPLAY VROOOOOM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8bf539b6bb689d09.png" tvg-id="1224249",NL┃ VIAPLAY VROOOOOM REPLAY 39 HD [23-11-2025]
+#EXTINF:-1 group-title="NL┃ VIAPLAY VROOOOOM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8bf539b6bb689d09.png" tvg-id="1224249",NL┃ VIAPLAY VROOOOOM REPLAY 39 HD [04-12-2026]
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1224249&extension=ts
 #EXTINF:-1 group-title="NL┃ VIAPLAY VROOOOOM" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8bf539b6bb689d09.png" tvg-id="1224261",NL┃ VIAPLAY VROOOOOM REPLAY 40 HD [29-11-2025]
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1224261&extension=ts
@@ -3567,31 +3567,31 @@ http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=2455419&exten
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=2455418&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141382",☰☰☰☰ PPV LIVE EVENT┃ ☰☰☰☰
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141382&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141417",LIVE EVENT 01 - 10am UFC Fight Night Adesanya v Kopylov
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141417",LIVE EVENT 01 - 9am Snowbird Outlaw Nationals Brandenton
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141417&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141416",LIVE EVENT 02 - 6pm Benavidez v Cieslak
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141416",LIVE EVENT 02 - 12pm Snowball Derby Five Flags
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141416&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141415",LIVE EVENT 03 - (HD) Benavidez v Cieslak
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141415",LIVE EVENT 03 - 12pm Redstall v Brankaer
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141415&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141414",LIVE EVENT 04 - 11:30am/2pm Walker v Rocha
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141414",LIVE EVENT 04 - 5:30pm Fury FC
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141414&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141413",LIVE EVENT 05 - 11:45am Oktagon 99 Aras v Flores
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141413",LIVE EVENT 05 - 9pm 559 Fights 129
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141413&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141412",LIVE EVENT 06 - 12pm Senshi 34
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141412",LIVE EVENT 06 - NO EVENT
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141412&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141411",LIVE EVENT 07 - 12pm Fight Club Rush 32
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141411",LIVE EVENT 07 - NO EVENT
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141411&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141410",LIVE EVENT 08 - 1pm Bushido 106
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141410",LIVE EVENT 08 - NO EVENT
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141410&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141409",LIVE EVENT 09 - 1:30/3:30pm Cage Warriors 216
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141409",LIVE EVENT 09 - NO EVENT
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141409&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141408",LIVE EVENT 10 - 2:50pm Oktagon Roma 30 Years
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141408",LIVE EVENT 10 - NO EVENT
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141408&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141407",LIVE EVENT 11 - 9pm BKB 62 Ortiz v Duran Jr
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141407",LIVE EVENT 11 - NO EVENT
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141407&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141406",LIVE EVENT 12 - 10am Snowbird Outlaw Nationals Brandenton
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141406",LIVE EVENT 12 - NO EVENT
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141406&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141405",LIVE EVENT 13 - 10:45am Snowball Derby Five Flags
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141405",LIVE EVENT 13 - NO EVENT
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141405&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141404",LIVE EVENT 14 - NO EVENT
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1141404&extension=ts
@@ -9547,9 +9547,9 @@ http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1312990&exten
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1312989&extension=ts
 #EXTINF:-1 group-title="UK┃ LIVE FOOTBALL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png" tvg-id="1313081",☰☰☰☰ UK┃ LIVE FOOTBALL ☰☰☰☰
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1313081&extension=ts
-#EXTINF:-1 group-title="UK┃ LIVE FOOTBALL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png" tvg-id="1313084",Live Football 01 : Wimborne v Bradford 7:30pm uk
+#EXTINF:-1 group-title="UK┃ LIVE FOOTBALL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png" tvg-id="1313084",Live Football 01 : Dover  v Leicester 17:15pm uk
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1313084&extension=ts
-#EXTINF:-1 group-title="UK┃ LIVE FOOTBALL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png" tvg-id="1313085",Live Football 02 : Norway vs Wales 17:00 pm
+#EXTINF:-1 group-title="UK┃ LIVE FOOTBALL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png" tvg-id="1313085",Live Football 02 : Barrow vs Kidderminster  20:00 pm
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1313085&extension=ts
 #EXTINF:-1 group-title="UK┃ LIVE FOOTBALL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png" tvg-id="1313086",Live Football 03 : Georgia vs Hungary 17:00 pm
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1313086&extension=ts
@@ -12239,7 +12239,7 @@ http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=941582&extens
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=941581&extension=ts
 #EXTINF:-1 group-title="FR┃ DAZN LIVE PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_df4cd284935f071b.png" tvg-id="941580",FR┃ DAZEN EVENT 10 HD
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=941580&extension=ts
-#EXTINF:-1 group-title="FR┃ DISNEY+ SPORT PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" tvg-id="1987629",D+ FR 01|  NCAA - Football - Lehigh vs. Stephen F. Austin (Second Round) (2026-12-05 18:50:00)
+#EXTINF:-1 group-title="FR┃ DISNEY+ SPORT PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" tvg-id="1987629",D+ FR 01|  NCAA Track & Field - HBCU & New England Challenge (2026-12-05 16:52:37)
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1987629&extension=ts
 #EXTINF:-1 group-title="FR┃ DISNEY+ SPORT PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" tvg-id="1987630",D+ FR 02|  NCAA Swimming & Diving - Georgia Fall Invitational (Diving Prelims) (2026-11-21 16:20:00)
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1987630&extension=ts
@@ -20861,9 +20861,9 @@ http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1365358&exten
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1365359&extension=ts
 #EXTINF:-1 group-title="USA┃ NBA LEAGUE PASS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1365360",USA┃ NBA LEAGUE PASS 15
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1365360&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118739",Atlanta Hawks vs Philadelphia 76ers @ Dec 4 7:00 PM :NBA  01
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118739",Detroit Pistons vs Boston Celtics (Prime Video) @ Dec 5 7:30 PM :NBA  01
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1118739&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118740",Dallas Mavericks vs San Antonio Spurs @ Dec 4 9:30 PM :NBA  02
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118740",Portland Trail Blazers vs Memphis Grizzlies (Prime Video) @ Dec 5 10:00 PM :NBA  02
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1118740&extension=ts
 #EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118741",:NBA  03
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1118741&extension=ts
@@ -20989,29 +20989,29 @@ http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=569230&extens
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=569229&extension=ts
 #EXTINF:-1 group-title="USA┃ NBA REPLAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e66fd85bbe4e930b.png" tvg-id="569228",US┃ NBA REPLAY 17 HD
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=569228&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120139",NHL | 01 - 1pm Red Wings @ Bruins
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120139",NHL | 01 - 3pm Sharks @ Penguins
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1120139&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120140",NHL | 02 - 1pm Panthers @ Canadiens
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120140",NHL | 02 - 5pm Predators @ Blues
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1120140&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120141",NHL | 03 - 2pm Blue Jackets @ Predators
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120141",NHL | 03 - 7pm Senators @ Canadiens
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1120141&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120142",NHL | 04 - 3pm Devils @ Penguins
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120142",NHL | 04 - 7pm Oilers @ Blackhawks
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1120142&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120143",NHL | 05 - 3:30pm Capitals @ Flames
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120143",NHL | 05 - 8pm Jets @ Ducks
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1120143&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120144",NHL | 06 - 7pm Lightning @ Senators
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120144",NHL | 06 - 8pm Sabres @ Kraken
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1120144&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120145",NHL | 07 - 7pm Avalanche @ Rangers
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120145",NHL | 07 -
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1120145&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120146",NHL | 08 - 7pm Maple Leafs @ Hurricanes
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120146",NHL | 08 -
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1120146&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120147",NHL | 09 - 7pm Jets @ Golden Knights
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120147",NHL | 09 -
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1120147&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120148",NHL | 10 - 8pm Flyers @ Wild
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120148",NHL | 10 -
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1120148&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120149",NHL | 11 - 10pm Mammoth @ Kings
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120149",NHL | 11 -
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1120149&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120150",NHL | 12 - 10pm Stars @ Canucks
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120150",NHL | 12 -
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1120150&extension=ts
 #EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120151",NHL | 13 -
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1120151&extension=ts
@@ -21463,19 +21463,19 @@ http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1366777&exten
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1366776&extension=ts
 #EXTINF:-1 group-title="USA┃ MILB" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2ffa91b1400744f1.png" tvg-id="1366775",:Milb  100
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=1366775&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861596",The Kid From Philly @ :MLS  01
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861596",MLS Countdown @ Dec 5 7:00 PM :MLS  01
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=861596&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861597",MLS Young Player of the Year @ :MLS  02
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861597",New England Revolution vs Columbus Crew @ Dec 5 7:30 PM :MLS  02
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=861597&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861598",MLS Countdown @ Dec 2 6:15 PM :MLS  03
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861598",MLS Wrap Up⁩ @ Dec 5 10:00 PM :MLS  03
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=861598&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861599",New England Revolution vs Philadelphia Union @ Dec 2 7:00 PM :MLS  04
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861599",:MLS  04
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=861599&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861600",St Louis CITY SC vs Los Angeles Football Club @ Dec 2 8:00 PM :MLS  05
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861600",:MLS  05
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=861600&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861601",San Jose Earthquakes vs Houston Dynamo FC @ Dec 2 9:30 PM :MLS  06
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861601",:MLS  06
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=861601&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861602",MLS Wrap Up⁩ @ Dec 3 12:30 AM :MLS  07
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861602",:MLS  07
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=861602&extension=ts
 #EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861603",:MLS  08
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:18:15:1D&stream=861603&extension=ts
