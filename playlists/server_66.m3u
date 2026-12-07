@@ -1297,6 +1297,14 @@ http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=530&extension=t
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=531&extension=ts
 #EXTINF:-1 group-title="TR ✨ YEREL" tvg-logo="https://r.resimlink.com/2B4Vb.png" tvg-id="532",ZONGULDAK KANAL Z
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=532&extension=ts
+#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lZL5RSSgLSewP0pi8rK4znb9FYZ.jpg" tvg-id="597539",GONUL DAGI ⚜️ SON BOLUM
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=597539&extension=ts
+#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hjeB5dW5QKdBtlzS3FZrqqDHXNi.jpg" tvg-id="933671",Başkalarının Hayatı  (2026)  ⚜️ SON BOLUM
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=933671&extension=ts
+#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3Qwhs7xxf9LILllWLnxbSaCBNDf.jpg" tvg-id="858987",Güller ve Günahlar ⚜️ SON BOLUM
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=858987&extension=ts
+#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6nmdHwVErYl9HOFhesRSMFC3HKj.jpg" tvg-id="746494",Güldür Güldür Show  ⚜️ SON BOLUM
+http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=746494&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uHIOTJXN9nNTc51WyunL43Fvge3.jpg" tvg-id="858861",Tasacak Bu Deniz ⚜️ SON BOLUM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=858861&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mUYV9u68G0EEYXl0u6WMHOIGU7G.jpg" tvg-id="597481",KIZILCIK ŞERBETİ ⚜️ SON BOLUM
@@ -1335,14 +1343,6 @@ http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=932048&extensio
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=638071&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg" tvg-id="933726",Ömür Usta  (2026)  ⚜️ SON BOLUM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=933726&extension=ts
-#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lZL5RSSgLSewP0pi8rK4znb9FYZ.jpg" tvg-id="597539",GONUL DAGI ⚜️ SON BOLUM
-http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=597539&extension=ts
-#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hjeB5dW5QKdBtlzS3FZrqqDHXNi.jpg" tvg-id="933671",Başkalarının Hayatı  (2026)  ⚜️ SON BOLUM
-http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=933671&extension=ts
-#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3Qwhs7xxf9LILllWLnxbSaCBNDf.jpg" tvg-id="858987",Güller ve Günahlar ⚜️ SON BOLUM
-http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=858987&extension=ts
-#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6nmdHwVErYl9HOFhesRSMFC3HKj.jpg" tvg-id="746494",Güldür Güldür Show  ⚜️ SON BOLUM
-http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=746494&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sQTx2hiwi9CmRYyt6CAV5sf8C1T.jpg" tvg-id="853620",Halef: Köklerin Çağrısı  ⚜️ SON BOLUM
 http://zerotv.eu:8080/play/live.php?mac=00:1A:79:34:67:AC&stream=853620&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zOqcJuBcEgzwKax9jHQM4MGAy0y.jpg" tvg-id="935067",Sevdam Karadeniz (2026) ⚜️ SON BOLUM
