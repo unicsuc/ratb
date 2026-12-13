@@ -93,6 +93,48 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=895003&exte
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=895004&extension=ts
 #EXTINF:-1 group-title="UCL┃ CHAMPIONS LEAGUE" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3779358f1c32b856.png" tvg-id="895005",UCL┃ TABII SPOR 6 HD [TR]
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=895005&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502706",NL┃ NPO START BOER ZOEKT VROUW HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502706&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502705",NL┃ NPO START URK! HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502705&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502704",NL┃ NPO START GRAND HOTEL AAN ZEE HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502704&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502703",NL┃ NPO START PRO DEO HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502703&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502702",NL┃ NPO START HET GOUDEN UUR HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502702&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502701",NL┃ NPO START DE HANSLERS VAN DE PISTE NAAR DE PLAYA HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502701&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502700",NL┃ NPO START HET ROER OM HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502700&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502699",NL┃ NPO START FLIKKEN ROTTERDAM HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502699&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502612",NL┃ NPO START FAMILIE GILLIS MASSA IS KASSA HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502612&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502611",NL┃ NPO START FORT ALPHA HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502611&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502610",NL┃ NPO START DE BAUERS EEN NIEUWE FASE HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502610&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502609",NL┃ NPO START DE BOGAARTJES HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502609&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502608",NL┃ NPO START BIJ ONS OP DE WALLEN HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502608&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502607",NL┃ NPO START SMERIS HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502607&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502606",NL┃ NPO START ELIXER HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502606&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502605",NL┃ NPO START WOESTE GROND HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502605&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502604",NL┃ NPO START STRIJDERS HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502604&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502603",NL┃ NPO START OOGAPPELS HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502603&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502602",NL┃ NPO START HUNTED NL VIPS HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502602&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502601",NL┃ NPO START HEL OF HOTEL HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502601&extension=ts
+#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="2502600",NL┃ NPO START GROTE GEZINNEN GROTE VAKANTIES HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2502600&extension=ts
 #EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_homealone.png" tvg-id="2456336",XMAS ❄┃ HOME ALONE HD
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2456336&extension=ts
 #EXTINF:-1 group-title="XMAS ❄┃ CHRISTMAS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_xmas_oneplay.png" tvg-id="2456330",XMAS ❄┃ XMAS PREMIERE 1 HD
@@ -2131,34 +2173,6 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=851701&exte
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=851919&extension=ts
 #EXTINF:-1 group-title="NL┃ OD VIDEOLAND" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1088d32bebbe6b33.png" tvg-id="851700",NL┃ VIDEOLAND ZWARTE TULP HD
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=851700&extension=ts
-#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="1029448",NL┃ NPO START 3 OP REIS HD
-http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1029448&extension=ts
-#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="1029475",NL┃ NPO START CHATEAU MEILAND LA DOLCE VITA HD
-http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1029475&extension=ts
-#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="1029474",NL┃ NPO START ELIXER HD
-http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1029474&extension=ts
-#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="1029476",NL┃ NPO START FLIKKEN ROTTERDAM HD
-http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1029476&extension=ts
-#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="1029473",NL┃ NPO START HOLLANDS HOOP HD
-http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1029473&extension=ts
-#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="1029471",NL┃ NPO START IK WEET WIE JE BENT HD
-http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1029471&extension=ts
-#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="1029470",NL┃ NPO START KLEM HD
-http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1029470&extension=ts
-#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="1029469",NL┃ NPO START OJANNEKE EN DE SEXTORTIONTAPES HD
-http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1029469&extension=ts
-#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="1029468",NL┃ NPO START OOGAPPELS HD
-http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1029468&extension=ts
-#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="1029467",NL┃ NPO START PENOZA HD
-http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1029467&extension=ts
-#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="1029463",NL┃ NPO START SIHAME HD
-http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1029463&extension=ts
-#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="1029464",NL┃ NPO START SMERIS HD
-http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1029464&extension=ts
-#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="1029465",NL┃ NPO START STRIJDERS HD
-http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1029465&extension=ts
-#EXTINF:-1 group-title="NL┃ OD NPO START" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d8e01d78d2fde283.png" tvg-id="1029466",NL┃ NPO START WOESTE GROND HD
-http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1029466&extension=ts
 #EXTINF:-1 group-title="NL┃ OD NLZIET" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_49b7d963f4b152b2.png" tvg-id="2359918",NL┃ AMERICAN NINJA WARRIOR
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2359918&extension=ts
 #EXTINF:-1 group-title="NL┃ OD NLZIET" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_967d4bdeaf4bb17c.png" tvg-id="2359911",NL┃ BAR RESCUE
@@ -3569,21 +3583,21 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2455419&ext
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2455418&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141382",☰☰☰☰ PPV LIVE EVENT┃ ☰☰☰☰
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141382&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141417",LIVE EVENT 01 - 8:30am ONE Friday Fights 182 Dedduanglek v Dotsenko
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141417",LIVE EVENT 01 - 8pm Anthony Pettis FC 27
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141417&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141416",LIVE EVENT 02 - 1:30pm Ares 46
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141416",LIVE EVENT 02 - NO EVENT
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141416&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141415",LIVE EVENT 03 - 6pm Fury v Joshua
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141415",LIVE EVENT 03 - NO EVENT
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141415&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141414",LIVE EVENT 04 - (HD) Fury v Joshua
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141414",LIVE EVENT 04 - NO EVENT
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141414&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141413",LIVE EVENT 05 - 7pm BKFC 97 Henry v Collard
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141413",LIVE EVENT 05 - NO EVENT
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141413&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141412",LIVE EVENT 06 - 8pm GCW Home for the Hellidays
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141412",LIVE EVENT 06 - NO EVENT
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141412&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141411",LIVE EVENT 07 - 9pm Gamebred FC
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141411",LIVE EVENT 07 - NO EVENT
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141411&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141410",LIVE EVENT 08 - 7:30pm USAC Night of Champions
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141410",LIVE EVENT 08 - NO EVENT
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141410&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141409",LIVE EVENT 09 - NO EVENT
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141409&extension=ts
@@ -3619,7 +3633,7 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141395&ext
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141394&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141393",LIVE EVENT 25 - NO EVENT
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141393&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141392",LIVE EVENT 26 - MAIN STAGE Live From Coachella 2026
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141392",LIVE EVENT 26 - MAINSTAGE  Tomorrowland 2026
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141392&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141391",LIVE EVENT 27 - FREEDOM STAGE Tomorrowland 2026
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141391&extension=ts
@@ -3637,11 +3651,11 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141386&ext
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141385&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141384",LIVE EVENT 34 -
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141384&extension=ts
-#EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="181569",UFC event: 0 name: UFC 335: ON THE LINE start:2026-12-09 23:55:00 stop:2026-12-10 05:00:00
+#EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="181569",UFC event 00 : ANTHONY PETTIS FC 27 start:2026-12-14 01:55:00 stop:2026-12-14 07:00:00
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=181569&extension=ts
-#EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="181568",UFC 01 : 559 FIGHTS: 129 start:2026-12-07 02:55:00 stop:2026-12-07 08:00:00
+#EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="181568",UFC event 01 : UFC 335: FIGHT PASS PRELIMS start:2026-12-12 22:55:00 stop:2026-12-13 01:00:00
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=181568&extension=ts
-#EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="181567",UFC 02 : BUDO SENTO CHAMPIONSHIP 38 start:2026-12-05 01:55:00 stop:2026-12-05 07:00:00
+#EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="181567",UFC event 02 : (ESPAÑOL) UFC 335: FIGHT PASS PRELIMINARES start:2026-12-12 22:55:00 stop:2026-12-13 01:00:00
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=181567&extension=ts
 #EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141607",UFC 03 : TUFF-N-UFF 159 start:2026-12-05 03:55:00 stop:2026-12-05 09:00:00
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141607&extension=ts
@@ -3649,17 +3663,17 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141607&ext
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141606&extension=ts
 #EXTINF:-1 group-title="PPV┃ UFC PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141605",UFC 05 :
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141605&extension=ts
-#EXTINF:-1 group-title="PPV┃ BOXING PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1947323",BOXING 01 : Tyson fury vs Anthony joshua FHD 20:00pm
+#EXTINF:-1 group-title="PPV┃ BOXING PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1947323",BOXING 01 : Bivol vs. Smith & Soro vs. Liddard
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1947323&extension=ts
-#EXTINF:-1 group-title="PPV┃ BOXING PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1947324",BOXING 02 : Tyson fury vs Anthony joshua FHD Backup 20:00pm
+#EXTINF:-1 group-title="PPV┃ BOXING PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1947324",BOXING 02 : Bivol vs. Smith & Soro vs. Liddard
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1947324&extension=ts
-#EXTINF:-1 group-title="PPV┃ BOXING PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1947325",BOXING 03 | Tyson Fury vs Anthony Joshua 20:00 HD Feed
+#EXTINF:-1 group-title="PPV┃ BOXING PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1947325",BOXING 03 | Bivol vs. Smith & Soro vs. Liddard
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1947325&extension=ts
-#EXTINF:-1 group-title="PPV┃ BOXING PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1947326",BOXING  04 | Tyson Fury vs Anthony Joshua 20:00 SD Feed
+#EXTINF:-1 group-title="PPV┃ BOXING PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1947326",BOXING  04 | Lara v Tszyu
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1947326&extension=ts
-#EXTINF:-1 group-title="PPV┃ BOXING PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1947327",Boxing  05  :  Canelo vs Mbilli UK 2:00pm
+#EXTINF:-1 group-title="PPV┃ BOXING PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1947327",Boxing  05  | Lara v Tszyu
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1947327&extension=ts
-#EXTINF:-1 group-title="PPV┃ BOXING PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1947328",Boxing 6: Canelo vs Mbilli UK 2:00pm
+#EXTINF:-1 group-title="PPV┃ BOXING PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1947328",Boxing 6 |  Lara v Tszyu
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1947328&extension=ts
 #EXTINF:-1 group-title="PPV┃ BOXING PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1947329",Boxing 7: Jake Paul vs Anthony Joshua
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1947329&extension=ts
@@ -3753,17 +3767,17 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1091523&ext
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1972846&extension=ts
 #EXTINF:-1 group-title="PPV┃ TENNIS PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" tvg-id="1972847",PPV┃ TENNIS CHANNEL FHD
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1972847&extension=ts
-#EXTINF:-1 group-title="PPV┃ TENNIS PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" tvg-id="1972796",Kumstat, Jan vs Basile, Pierluigi @ Dec 11 14:00 PM - Next Gen ATP Finals :Tennis  01
+#EXTINF:-1 group-title="PPV┃ TENNIS PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" tvg-id="1972796",Griekspoor, Tallon vs Blockx, Alexander @ Dec 13 13:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  01
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1972796&extension=ts
-#EXTINF:-1 group-title="PPV┃ TENNIS PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" tvg-id="1972797",Kouame, Moise vs Sakamoto, Rei @ Dec 11 15:10 PM - Next Gen ATP Finals :Tennis  02
+#EXTINF:-1 group-title="PPV┃ TENNIS PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" tvg-id="1972797",Auger-Aliassime, Félix vs Humbert, Ugo @ Dec 13 14:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  02
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1972797&extension=ts
-#EXTINF:-1 group-title="PPV┃ TENNIS PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" tvg-id="1972798",Landaluce, Martin vs Cina, Federico @ Dec 11 19:30 PM - Next Gen ATP Finals :Tennis  03
+#EXTINF:-1 group-title="PPV┃ TENNIS PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" tvg-id="1972798",Nakashima, Brandon vs Rune, Holger @ Dec 13 15:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  03
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1972798&extension=ts
-#EXTINF:-1 group-title="PPV┃ TENNIS PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" tvg-id="1972799",Blanch, Darwin vs Schwaerzler, Joel @ Dec 11 20:40 PM - Next Gen ATP Finals :Tennis  04
+#EXTINF:-1 group-title="PPV┃ TENNIS PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" tvg-id="1972799",Rublev, Andrey vs Borg, Leo @ Dec 13 16:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  04
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1972799&extension=ts
-#EXTINF:-1 group-title="PPV┃ TENNIS PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" tvg-id="1972800",Osaka, Naomi vs Anisimova, Amanda @ Dec 12 01:00 AM - Charlotte Invitational :Tennis  05
+#EXTINF:-1 group-title="PPV┃ TENNIS PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" tvg-id="1972800",Landaluce, Martin vs Blanch, Darwin @ Dec 13 17:00 PM - Next Gen ATP Finals :Tennis  05
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1972800&extension=ts
-#EXTINF:-1 group-title="PPV┃ TENNIS PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" tvg-id="1972801",Tiafoe, Frances vs Tien, Learner @ Dec 12 02:30 AM - Charlotte Invitational :Tennis  06
+#EXTINF:-1 group-title="PPV┃ TENNIS PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" tvg-id="1972801",TBD vs TBD @ Dec 13 17:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  06
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1972801&extension=ts
 #EXTINF:-1 group-title="PPV┃ TENNIS PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png" tvg-id="1972802",:Tennis  07
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1972802&extension=ts
@@ -9549,7 +9563,7 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1312990&ext
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1312989&extension=ts
 #EXTINF:-1 group-title="UK┃ LIVE FOOTBALL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png" tvg-id="1313081",☰☰☰☰ UK┃ LIVE FOOTBALL ☰☰☰☰
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1313081&extension=ts
-#EXTINF:-1 group-title="UK┃ LIVE FOOTBALL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png" tvg-id="1313084",Live Football 01 : Dover  v Leicester 17:15pm uk
+#EXTINF:-1 group-title="UK┃ LIVE FOOTBALL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png" tvg-id="1313084",Live Football 01 : Chelsea v  London City 12:45 pm
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1313084&extension=ts
 #EXTINF:-1 group-title="UK┃ LIVE FOOTBALL" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png" tvg-id="1313085",Live Football 02 : Barrow vs Kidderminster  20:00 pm
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1313085&extension=ts
@@ -12241,7 +12255,7 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=941582&exte
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=941581&extension=ts
 #EXTINF:-1 group-title="FR┃ DAZN LIVE PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_df4cd284935f071b.png" tvg-id="941580",FR┃ DAZEN EVENT 10 HD
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=941580&extension=ts
-#EXTINF:-1 group-title="FR┃ DISNEY+ SPORT PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" tvg-id="1987629",D+ FR 01|  NCAA - Football - UNC Pembroke vs. #1 Ferris State (Semifinal) (2026-12-12 16:50:00)
+#EXTINF:-1 group-title="FR┃ DISNEY+ SPORT PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" tvg-id="1987629",D+ FR 01|  Biathlon - avant course (2026-12-13 09:35:00)
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1987629&extension=ts
 #EXTINF:-1 group-title="FR┃ DISNEY+ SPORT PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" tvg-id="1987630",D+ FR 02|  NCAA Swimming & Diving - Georgia Fall Invitational (Diving Prelims) (2026-11-21 16:20:00)
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1987630&extension=ts
@@ -12857,6 +12871,14 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2157653&ext
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2157654&extension=ts
 #EXTINF:-1 group-title="AL┃ ALBANIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_c866cdaabf01dfc5.png" tvg-id="2157655",AL┃ BIG BROTHER VIP KOSOVA 2 HD
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2157655&extension=ts
+#EXTINF:-1 group-title="AL┃ ALBANIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_48ddc0b71764b056b.png" tvg-id="2500496",AL┃ BIG BROTHER VIP ALBANIA 1 FHD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2500496&extension=ts
+#EXTINF:-1 group-title="AL┃ ALBANIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_48ddc0b71764b056b.png" tvg-id="2500498",AL┃ BIG BROTHER VIP ALBANIA 1 HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2500498&extension=ts
+#EXTINF:-1 group-title="AL┃ ALBANIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_b79fcfaaed8b6177b.png" tvg-id="2500497",AL┃ BIG BROTHER VIP ALBANIA 2 FHD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2500497&extension=ts
+#EXTINF:-1 group-title="AL┃ ALBANIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_b79fcfaaed8b6177b.png" tvg-id="2500499",AL┃ BIG BROTHER VIP ALBANIA 2 HD
+http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2500499&extension=ts
 #EXTINF:-1 group-title="AL┃ ALBANIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_856b9a50b66a0075.png" tvg-id="3",AL┃ TOP CHANNEL FHD
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=3&extension=ts
 #EXTINF:-1 group-title="AL┃ ALBANIA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_856b9a50b66a0075.png" tvg-id="5",AL┃ TOP CHANNEL HD
@@ -17551,17 +17573,17 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1365358&ext
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1365359&extension=ts
 #EXTINF:-1 group-title="USA┃ NBA LEAGUE PASS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1365360",USA┃ NBA LEAGUE PASS 15
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1365360&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118739",Boston Celtics vs San Antonio Spurs @ Dec 11 8:00 PM :NBA  01
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118739",Brooklyn Nets vs Boston Celtics @ Dec 13 3:00 PM :NBA  01
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118739&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118740",:NBA  02
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118740",Oklahoma City Thunder vs Toronto Raptors @ Dec 13 3:30 PM :NBA  02
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118740&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118741",:NBA  03
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118741",Indiana Pacers vs Detroit Pistons @ Dec 13 5:00 PM :NBA  03
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118741&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118742",:NBA  04
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118742",Chicago Bulls vs Houston Rockets @ Dec 13 6:00 PM :NBA  04
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118742&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118743",:NBA  05
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118743",San Antonio Spurs vs LA Clippers @ Dec 13 7:00 PM :NBA  05
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118743&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118744",:NBA  06
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118744",Sacramento Kings vs New Orleans Pelicans @ Dec 13 9:00 PM :NBA  06
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118744&extension=ts
 #EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118745",:NBA  07
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118745&extension=ts
@@ -17679,13 +17701,13 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=569230&exte
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=569229&extension=ts
 #EXTINF:-1 group-title="USA┃ NBA REPLAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e66fd85bbe4e930b.png" tvg-id="569228",US┃ NBA REPLAY 17 HD
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=569228&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120139",NHL | 01 - 7pm Rangers @ Red Wings
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120139",NHL | 01 - 1pm Bruins @ Hurricanes
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1120139&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120140",NHL | 02 - 7pm Flames @ Flyers
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120140",NHL | 02 - 6pm Blue Jackets @ Rangers
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1120140&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120141",NHL | 03 - 7pm Islanders @ Hurricanes
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120141",NHL | 03 - 7pm Ducks @ Maple Leafs
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1120141&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120142",NHL | 04 - 10pm Kings @ Sharks
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120142",NHL | 04 - 8pm Lightning @ Blues
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1120142&extension=ts
 #EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120143",NHL | 05 -
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1120143&extension=ts
@@ -18153,13 +18175,13 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1366777&ext
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1366776&extension=ts
 #EXTINF:-1 group-title="USA┃ MILB" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2ffa91b1400744f1.png" tvg-id="1366775",:Milb  100
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1366775&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861596",Charlotte FC vs FC Cincinnati @ Dec 6 11:00 AM :MLS  01
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861596",MLS Countdown @ Dec 12 5:30 PM :MLS  01
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=861596&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861597",FC Dallas vs St Louis CITY SC @ Dec 6 3:15 PM :MLS  02
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861597",New England Revolution vs Charlotte FC @ Dec 12 6:30 PM :MLS  02
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=861597&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861598",Vancouver Whitecaps FC vs San Jose Earthquakes @ Dec 6 6:00 PM :MLS  03
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861598",Vancouver Whitecaps FC vs St Louis CITY SC @ Dec 12 8:30 PM :MLS  03
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=861598&extension=ts
-#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861599",:MLS  04
+#EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861599",MLS Wrap Up⁩ @ Dec 12 11:30 PM :MLS  04
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=861599&extension=ts
 #EXTINF:-1 group-title="USA┃ MLS APPLE TV+" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png" tvg-id="861600",:MLS  05
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=861600&extension=ts
