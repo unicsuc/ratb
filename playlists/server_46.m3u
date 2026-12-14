@@ -3583,9 +3583,9 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2455419&ext
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=2455418&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141382",☰☰☰☰ PPV LIVE EVENT┃ ☰☰☰☰
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141382&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141417",LIVE EVENT 01 - 8pm Anthony Pettis FC 27
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141417",LIVE EVENT 01 - NO EVENT
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141417&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141416",LIVE EVENT 02 - NO EVENT
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141416",LIVE EVENT 02 - 8pm WWE Monday Night RAW John Cena Classic
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141416&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141415",LIVE EVENT 03 - NO EVENT
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1141415&extension=ts
@@ -12255,7 +12255,7 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=941582&exte
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=941581&extension=ts
 #EXTINF:-1 group-title="FR┃ DAZN LIVE PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_df4cd284935f071b.png" tvg-id="941580",FR┃ DAZEN EVENT 10 HD
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=941580&extension=ts
-#EXTINF:-1 group-title="FR┃ DISNEY+ SPORT PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" tvg-id="1987629",D+ FR 01|  Biathlon - avant course (2026-12-13 09:35:00)
+#EXTINF:-1 group-title="FR┃ DISNEY+ SPORT PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" tvg-id="1987629",D+ FR 01|  NCAA Women's Basketball - Little Rock vs. #3 Texas (2026-12-16 16:50:00)
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1987629&extension=ts
 #EXTINF:-1 group-title="FR┃ DISNEY+ SPORT PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b93b4653a9de80e1.png" tvg-id="1987630",D+ FR 02|  NCAA Swimming & Diving - Georgia Fall Invitational (Diving Prelims) (2026-11-21 16:20:00)
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1987630&extension=ts
@@ -17401,13 +17401,13 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=860862&exte
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=860850&extension=ts
 #EXTINF:-1 group-title="USA┃ NFL GAME PASS EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" tvg-id="860851",USA┃ NFL RED ZONE HD
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=860851&extension=ts
-#EXTINF:-1 group-title="USA┃ NFL GAME PASS EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" tvg-id="860849",NFL   | 4k - SNF 8:20pm Bills at Packers
+#EXTINF:-1 group-title="USA┃ NFL GAME PASS EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" tvg-id="860849",NFL   | 4k - MNF 8:15pm Steelers at Jaguars
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=860849&extension=ts
 #EXTINF:-1 group-title="USA┃ NFL GAME PASS EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" tvg-id="860848",NFL  | 01 -
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=860848&extension=ts
-#EXTINF:-1 group-title="USA┃ NFL GAME PASS EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" tvg-id="860847",NFL  | 02 - 1pm Chiefs at Bengals
+#EXTINF:-1 group-title="USA┃ NFL GAME PASS EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" tvg-id="860847",NFL  | 02 -
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=860847&extension=ts
-#EXTINF:-1 group-title="USA┃ NFL GAME PASS EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" tvg-id="860846",NFL  | 03 - 1pm Falcons at Browns
+#EXTINF:-1 group-title="USA┃ NFL GAME PASS EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" tvg-id="860846",NFL  | 03 -
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=860846&extension=ts
 #EXTINF:-1 group-title="USA┃ NFL GAME PASS EVENT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_423635335128c444.png" tvg-id="860845",NFL | 05 - 1PM 49ers at Browns
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=860845&extension=ts
@@ -17573,27 +17573,27 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1365358&ext
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1365359&extension=ts
 #EXTINF:-1 group-title="USA┃ NBA LEAGUE PASS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1365360",USA┃ NBA LEAGUE PASS 15
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1365360&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118739",Brooklyn Nets vs Boston Celtics @ Dec 13 3:00 PM :NBA  01
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118739",Charlotte Hornets vs Toronto Raptors @ Dec 14 7:00 PM :NBA  01
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118739&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118740",Oklahoma City Thunder vs Toronto Raptors @ Dec 13 3:30 PM :NBA  02
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118740",Detroit Pistons vs Brooklyn Nets @ Dec 14 7:00 PM :NBA  02
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118740&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118741",Indiana Pacers vs Detroit Pistons @ Dec 13 5:00 PM :NBA  03
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118741",Orlando Magic vs Philadelphia 76ers @ Dec 14 7:00 PM :NBA  03
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118741&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118742",Chicago Bulls vs Houston Rockets @ Dec 13 6:00 PM :NBA  04
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118742",Boston Celtics vs Washington Wizards @ Dec 14 7:30 PM :NBA  04
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118742&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118743",San Antonio Spurs vs LA Clippers @ Dec 13 7:00 PM :NBA  05
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118743",Chicago Bulls vs Miami Heat @ Dec 14 8:00 PM :NBA  05
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118743&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118744",Sacramento Kings vs New Orleans Pelicans @ Dec 13 9:00 PM :NBA  06
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118744",Dallas Mavericks vs Milwaukee Bucks @ Dec 14 8:00 PM :NBA  06
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118744&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118745",:NBA  07
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118745",Memphis Grizzlies vs Golden State Warriors @ Dec 14 8:00 PM :NBA  07
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118745&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118746",:NBA  08
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118746",Houston Rockets vs New York Knicks @ Dec 14 8:30 PM :NBA  08
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118746&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118747",:NBA  09
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118747",Phoenix Suns vs Atlanta Hawks @ Dec 14 9:00 PM :NBA  09
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118747&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118748",:NBA  10
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118748",Utah Jazz vs Minnesota Timberwolves @ Dec 14 9:00 PM :NBA  10
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118748&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118749",:NBA  11
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118749",Los Angeles Lakers vs New Orleans Pelicans @ Dec 14 10:00 PM :NBA  11
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118749&extension=ts
 #EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118750",:NBA  12
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1118750&extension=ts
@@ -17701,15 +17701,15 @@ http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=569230&exte
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=569229&extension=ts
 #EXTINF:-1 group-title="USA┃ NBA REPLAY" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e66fd85bbe4e930b.png" tvg-id="569228",US┃ NBA REPLAY 17 HD
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=569228&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120139",NHL | 01 - 1pm Bruins @ Hurricanes
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120139",NHL | 01 - 2pm Sabres @ Senators
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1120139&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120140",NHL | 02 - 6pm Blue Jackets @ Rangers
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120140",NHL | 02 - 7pm Panthers @ Flyers
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1120140&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120141",NHL | 03 - 7pm Ducks @ Maple Leafs
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120141",NHL | 03 - 7:30pm Oilers @ Canadiens
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1120141&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120142",NHL | 04 - 8pm Lightning @ Blues
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120142",NHL | 04 - 9pm Mammoth @ Avalanche
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1120142&extension=ts
-#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120143",NHL | 05 -
+#EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120143",NHL | 05 - 10pm Canucks @ Sharks
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1120143&extension=ts
 #EXTINF:-1 group-title="USA┃ NHL PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3529945d1947b9fa.png" tvg-id="1120144",NHL | 06 -
 http://me.mdmfista.com:80/play/live.php?mac=A0:BB:3E:00:03:CD&stream=1120144&extension=ts
