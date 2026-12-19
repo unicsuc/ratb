@@ -95,7 +95,7 @@ http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=895004&exte
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=895005&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141382",☰☰☰☰ PPV LIVE EVENT┃ ☰☰☰☰
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1141382&extension=ts
-#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141417",LIVE EVENT 01 - 8:30am ONE Friday Fights 183 Jaradchai v Bosi
+#EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141417",LIVE EVENT 01 - NO EVENT
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1141417&extension=ts
 #EXTINF:-1 group-title="PPV┃ PAY PER VIEW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c93a34f62ca68533.png" tvg-id="1141416",LIVE EVENT 02 - 5pm Prelims DeMoor v Arlovski
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1141416&extension=ts
@@ -8217,29 +8217,29 @@ http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1365358&ext
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1365359&extension=ts
 #EXTINF:-1 group-title="USA┃ NBA LEAGUE PASS" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1365360",USA┃ NBA LEAGUE PASS 15
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1365360&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118739",Indiana Pacers vs Portland Trail Blazers @ Dec 17 7:00 PM :NBA  01
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118739",Charlotte Hornets vs Oklahoma City Thunder (Hornets) @ Dec 18 7:00 PM :NBA  01
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1118739&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118740",Philadelphia 76ers vs Dallas Mavericks @ Dec 17 7:00 PM :NBA  02
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118740",Washington Wizards vs New York Knicks @ Dec 18 7:00 PM :NBA  02
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1118740&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118741",Denver Nuggets vs Atlanta Hawks @ Dec 17 9:00 PM :NBA  03
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118741",Toronto Raptors vs Golden State Warriors @ Dec 18 7:00 PM :NBA  03
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1118741&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118742",:NBA  04
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118742",Boston Celtics vs Utah Jazz @ Dec 18 7:30 PM :NBA  04
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1118742&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118743",:NBA  05
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118743",Brooklyn Nets vs Orlando Magic @ Dec 18 7:30 PM :NBA  05
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1118743&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118744",:NBA  06
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118744",Detroit Pistons vs Cleveland Cavaliers @ Dec 18 7:30 PM :NBA  06
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1118744&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118745",:NBA  07
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118745",Miami Heat vs LA Clippers @ Dec 18 8:00 PM :NBA  07
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1118745&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118746",:NBA  08
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118746",Memphis Grizzlies vs Houston Rockets @ Dec 18 8:00 PM :NBA  08
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1118746&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118747",:NBA  09
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118747",Milwaukee Bucks vs Phoenix Suns @ Dec 18 8:00 PM :NBA  09
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1118747&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118748",:NBA  10
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118748",Minnesota Timberwolves vs Los Angeles Lakers  @ Dec 18 8:00 PM :NBA  10
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1118748&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118749",:NBA  11
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118749",New Orleans Pelicans vs Sacramento Kings  @ Dec 18 8:00 PM :NBA  11
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1118749&extension=ts
-#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118750",:NBA  12
+#EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118750",San Antonio Spurs vs Chicago Bulls @ Dec 18 8:00 PM :NBA  12
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1118750&extension=ts
 #EXTINF:-1 group-title="USA┃ NBA PPV VIP" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af3e86ad182bc8b0.png" tvg-id="1118751",NBA 13 :
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1118751&extension=ts
@@ -8519,9 +8519,9 @@ http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=569247&exte
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1947415&extension=ts
 #EXTINF:-1 group-title="USA┃ MLB PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f6f536fad7243695.png" tvg-id="1947416",USA┃ MLB STRIKE ZONE
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=1947416&extension=ts
-#EXTINF:-1 group-title="USA┃ MLB PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f6f536fad7243695.png" tvg-id="861349",MLB 01 |  Brewers x Rays start:2026-10-28 00:00:00 stop:2026-10-28 07:13:20
+#EXTINF:-1 group-title="USA┃ MLB PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f6f536fad7243695.png" tvg-id="861349",MLB 01 |
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=861349&extension=ts
-#EXTINF:-1 group-title="USA┃ MLB PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f6f536fad7243695.png" tvg-id="861348",MLB 02 : Brewers x Dodgers start:2026-10-16 01:00:00 stop:2026-10-16 08:13:20
+#EXTINF:-1 group-title="USA┃ MLB PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f6f536fad7243695.png" tvg-id="861348",MLB 02 :
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=861348&extension=ts
 #EXTINF:-1 group-title="USA┃ MLB PPV" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f6f536fad7243695.png" tvg-id="861347",MLB 03 :
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:54:E6:6C&stream=861347&extension=ts
