@@ -1297,6 +1297,12 @@ http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=530&extension=t
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=531&extension=ts
 #EXTINF:-1 group-title="TR ✨ YEREL" tvg-logo="https://r.resimlink.com/2B4Vb.png" tvg-id="532",ZONGULDAK KANAL Z
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=532&extension=ts
+#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/E8tR39iX2XNZdqeDA5REFDquU6.jpg" tvg-id="786549",UZAK SEHIR ⚜️ SON BOLUM
+http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=786549&extension=ts
+#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qnImGr6hA1GJb0IBxulxoOswF6D.jpg" tvg-id="932064",Altı Üstü İstanbul ⚜️ SON BOLUM
+http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=932064&extension=ts
+#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kMEUr1CH5fGmeae3rVP4xDfD9t3.jpg" tvg-id="932065",Evlilik Güzeldir  ⚜️ SON BOLUM
+http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=932065&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/erd75Gon5bXL38kngnH6DCrOUj2.jpg" tvg-id="932048",Daha 17 ⚜️ SON BOLUM
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=932048&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jJ7kZ2KK8VlXCeFRluqSuFzbL3z.jpg" tvg-id="638071",TESKILAT ⚜️ SON BOLUM
@@ -1327,12 +1333,6 @@ http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=933435&extensio
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=931518&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gLGXHS3o0BuJhd3wDTTYddrRsxZ.jpg" tvg-id="643890",MEHMED FETIHLER SULTANI ⚜️ SON BOLUM
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=643890&extension=ts
-#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/E8tR39iX2XNZdqeDA5REFDquU6.jpg" tvg-id="786549",UZAK SEHIR ⚜️ SON BOLUM
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=786549&extension=ts
-#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qnImGr6hA1GJb0IBxulxoOswF6D.jpg" tvg-id="932064",Altı Üstü İstanbul ⚜️ SON BOLUM
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=932064&extension=ts
-#EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kMEUr1CH5fGmeae3rVP4xDfD9t3.jpg" tvg-id="932065",Evlilik Güzeldir  ⚜️ SON BOLUM
-http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=932065&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hjeB5dW5QKdBtlzS3FZrqqDHXNi.jpg" tvg-id="933671",Başkalarının Hayatı  (2026)  ⚜️ SON BOLUM
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=933671&extension=ts
 #EXTINF:-1 group-title="TR  ✨ DIZI SON BÖLÜMLER" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uHIOTJXN9nNTc51WyunL43Fvge3.jpg" tvg-id="858861",Tasacak Bu Deniz ⚜️ SON BOLUM
@@ -15511,6 +15511,10 @@ http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=627428&extensio
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=627427&extension=ts
 #EXTINF:-1 group-title="US ✨ NHL (EVENT)" tvg-logo="https://i.ibb.co/Vjk4wkR/image.png" tvg-id="627426",USA | NHL - Seattle Kraken
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=627426&extension=ts
+#EXTINF:-1 group-title="ALB ✨ NATIONAL" tvg-logo="https://i.ibb.co/vxzSvgRG/images-1.png" tvg-id="939479",BIG BROTHER ALBANIA 1
+http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=939479&extension=ts
+#EXTINF:-1 group-title="ALB ✨ NATIONAL" tvg-logo="https://i.ibb.co/tMRgzG6G/IMG-9642-960x570.jpg" tvg-id="939480",BIG BROTHER ALBANIA 2
+http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=939480&extension=ts
 #EXTINF:-1 group-title="ALB ✨ NATIONAL" tvg-logo="https://i.ibb.co/vxzSvgRG/images-1.png" tvg-id="935945",BIG BROTHER KOSOVA 1
 http://z1mag.xyz:8080/play/live.php?mac=00:1A:79:08:4D:7E&stream=935945&extension=ts
 #EXTINF:-1 group-title="ALB ✨ NATIONAL" tvg-logo="https://i.ibb.co/vxzSvgRG/images-1.png" tvg-id="935946",BIG BROTHER KOSOVA 2
